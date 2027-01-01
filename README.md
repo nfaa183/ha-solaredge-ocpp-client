@@ -1,8 +1,12 @@
 # SolarEdge OCPP Client for Home Assistant
 
-Home Assistant app that keeps a **SolarEdge ONE EV charger** (KEBA KC-P30) visible in
+Home Assistant app that keeps a **SolarEdge Home EV Charger** (KEBA KC-P30) visible in
 the SolarEdge app while the charger is controlled locally by Home Assistant
 (OCPP integration, evcc).
+
+Tested only on the KEBA-based charger (`SE-EVK22C00-01`, UDP `report 1` product `KC-P30`). The newer
+*SolarEdge ONE EV Charger* (product `ONE_EV`, firmware 04.00.xx) is different hardware without a
+web interface, so the credential capture is not possible on it.
 
 See [the app documentation](solaredge_ocpp_client/DOCS.md).
 

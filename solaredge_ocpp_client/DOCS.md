@@ -2,7 +2,7 @@
 
 ## Why
 
-A SolarEdge ONE EV charger (KEBA KC-P30) can only talk to one OCPP central system.
+A SolarEdge Home EV Charger (KEBA KC-P30) can only talk to one OCPP central system.
 When it is pointed at Home Assistant's [OCPP integration](https://github.com/lbbrhzn/ocpp)
 for local control, it disappears from the SolarEdge app.
 
@@ -43,8 +43,8 @@ charger is never contacted.
 
 1. Capture the credentials once (see "Capture mode" below); `/data/credentials.json`
    must exist.
-2. Set the entity options to match your install (defaults suit a SolarEdge ONE /
-   KEBA P30 behind the HA OCPP integration):
+2. Set the entity options to match your install (defaults suit a SolarEdge Home EV
+   Charger / KEBA P30 behind the HA OCPP integration):
    - `status_entity`, `energy_register_entity` (kWh), `power_entity` (kW),
      `current_l1_entity` / `l2` / `l3` (A), `current_offered_entity` (A);
    - `charge_point_vendor` / `model` / `serial` / `firmware` for BootNotification;
